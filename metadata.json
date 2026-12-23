@@ -1,0 +1,6 @@
+{
+  "name": "Sparkle Matrix Salon",
+  "description": "Luxury unisex beauty, hair, skin, and bridal makeup salon at DSO Compound, Court Road, Saharanpur, Uttar Pradesh. Rated 4.9 stars across 1,500+ Google reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
